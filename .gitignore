@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+android-app/build/
+android-app/*.keystore
+android-app/*.jks
+android-app/*.apk
+android-app/*.idsig
